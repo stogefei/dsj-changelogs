@@ -437,10 +437,145 @@
   };
   var releases = [
     {
+      id: 'ai-platform-v1-1-23-dsj-8',
+      version: 'AI-Platform-v1.1.23-dsj.8',
+      date: { tw: '2026-11-17 發版', cn: '2026-11-17 发布' },
+      badge: { tw: '目前版本', cn: '当前版本' },
+      meta: {
+        tw: '版本升級範圍：ab006f8ac89 至 HEAD（eb8485058df）。對外發版版本為 AI-Platform-v1.1.23-dsj.8，根 package 版本由 dsj.7 推進至 dsj.8；承載本次變更的 cloudpivot-admin-core、cloudpivot-locale、cloudpivot-portal-designer 對齊至 1.1.23-ai-platform-dsj.8（portal-designer 由 dsj.5 直接推進至 dsj.8）。共納入 5 筆可達提交（全部非合併）。',
+        cn: '版本升级范围：ab006f8ac89 至 HEAD（eb8485058df）。对外发布版本为 AI-Platform-v1.1.23-dsj.8，根 package 版本由 dsj.7 推进至 dsj.8；承载本次变更的 cloudpivot-admin-core、cloudpivot-locale、cloudpivot-portal-designer 对齐至 1.1.23-ai-platform-dsj.8（portal-designer 由 dsj.5 直接推进至 dsj.8）。共纳入 5 笔可达提交（全部非合并）。',
+      },
+      metrics: [
+        { num: '4', label: { tw: '更新主題', cn: '更新主题' } },
+        { num: '5', label: { tw: '可達提交', cn: '可达提交' } },
+        { num: '5', label: { tw: '非合併提交', cn: '非合并提交' } },
+        { num: '1.1.23', label: { tw: '發版基線', cn: '发布基线' } },
+      ],
+      summary: {
+        tw: '本次 AI-Platform-v1.1.23-dsj.8 為 11/09 版本的增量發版：修復應用、分組、表單、視圖與報表重命名後，管理端各處（設計器頁籤、標題、刪除確認、選擇器、依賴彈窗、應用管理）與行動端、門戶仍顯示舊名稱或多語系未解析名稱的問題；門戶設計器新增預設門戶名稱的多語系顯示，繁中名稱由「預設門戶」統一為「預設首頁」，並避免本地化名稱寫回資料庫；報表套件由 6.3.1-alpha.92 推進至 6.3.1-alpha.96，三套件版本對齊至 dsj.8。',
+        cn: '本次 AI-Platform-v1.1.23-dsj.8 为 11/09 版本的增量发布：修复应用、分组、表单、视图与报表重命名后，管理端各处（设计器页签、标题、删除确认、选择器、依赖弹窗、应用管理）与移动端、门户仍显示旧名称或多语言未解析名称的问题；门户设计器新增默认门户名称的多语言显示，繁体名称由“预设门户”统一为“预设首页”，并避免本地化名称写回数据库；报表组件由 6.3.1-alpha.92 推进至 6.3.1-alpha.96，三组件版本对齐至 dsj.8。',
+      },
+      sections: [
+        {
+          title: {
+            tw: '01 · 發版基線與套件版本對齊',
+            cn: '01 · 发布基线与组件版本对齐',
+          },
+          tags: ['PACKAGE', 'VERSION', 'DSJ'],
+          items: [
+            {
+              tw: '前端主工程對外發版口徑升級至 <code>AI-Platform-v1.1.23-dsj.8</code>；<code>cloudpivot-admin-core</code>、<code>cloudpivot-locale</code>、<code>cloudpivot-portal-designer</code> 升級至 <code>1.1.23-ai-platform-dsj.8</code>（<code>portal-designer</code> 由 <code>dsj.5</code> 直接推進至 <code>dsj.8</code>）。',
+              cn: '前端主工程对外发布口径升级至 <code>AI-Platform-v1.1.23-dsj.8</code>；<code>cloudpivot-admin-core</code>、<code>cloudpivot-locale</code>、<code>cloudpivot-portal-designer</code> 升级至 <code>1.1.23-ai-platform-dsj.8</code>（<code>portal-designer</code> 由 <code>dsj.5</code> 直接推进至 <code>dsj.8</code>）。',
+            },
+            {
+              tw: '其餘套件維持原版本線：<code>cloudpivot</code>、<code>designer</code>、<code>form</code>、<code>utils</code> 維持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code>、<code>list</code> 等維持 <code>dsj.5</code>，<code>cloudpivot-kindeditor</code> 維持 <code>dsj.3</code>，<code>extension-dsj</code> 維持 <code>1.1.22-ai-platform-dsj.2</code>；版本對齊不等同於新增業務功能模組。',
+              cn: '其余组件维持原版本线：<code>cloudpivot</code>、<code>designer</code>、<code>form</code>、<code>utils</code> 维持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code>、<code>list</code> 等维持 <code>dsj.5</code>，<code>cloudpivot-kindeditor</code> 维持 <code>dsj.3</code>，<code>extension-dsj</code> 维持 <code>1.1.22-ai-platform-dsj.2</code>；版本对齐不等同于新增业务功能模块。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '02 · 名稱修改未同步修復（跨模組按語系解析名稱）',
+            cn: '02 · 名称修改未同步修复（跨模块按语言解析名称）',
+          },
+          tags: ['I18N', 'BUGFIX', 'ADMIN', 'PORTAL'],
+          items: [
+            {
+              tw: '修復應用、分組、表單、視圖與報表重命名後未同步到其他位置的問題：管理端的設計器頁籤、頁面標題、刪除確認彈窗、模型/頁面選擇器、頁面依賴彈窗、報表設計器標題與儀表板清單等位置改為按目前語系解析名稱（管理端 <code>$getI18nName</code>、其他端 <code>getLangName</code>），不再直接顯示未本地化的 <code>name</code> 欄位。',
+              cn: '修复应用、分组、表单、视图与报表重命名后未同步到其他位置的问题：管理端的设计器页签、页面标题、删除确认弹窗、模型/页面选择器、页面依赖弹窗、报表设计器标题与仪表板清单等位置改为按当前语言解析名称（管理端 <code>$getI18nName</code>、其他端 <code>getLangName</code>），不再直接显示未本地化的 <code>name</code> 字段。',
+            },
+            {
+              tw: '表單重命名後同步回寫 <code>name_i18n</code>；資料模型頁頭、應用設定頁頭、流程選擇器樹、流程屬性應用樹同步按語系顯示；應用中心搜尋高亮與刪除確認改以語系名稱匹配與呈現。',
+              cn: '表单重命名后同步回写 <code>name_i18n</code>；数据模型页头、应用设置页头、流程选择器树、流程属性应用树同步按语言显示；应用中心搜索高亮与删除确认改以语言名称匹配与呈现。',
+            },
+            {
+              tw: '系統管理「應用範圍」中不可操作列的應用名稱改按應用編碼從最新應用列表取值，不再顯示儲存時的舊名稱快照；應用管理清單中的應用包名稱、應用選擇樹的節點名稱同步按語系顯示。',
+              cn: '系统管理“应用范围”中不可操作行的应用名称改按应用编码从最新应用列表取值，不再显示保存时的旧名称快照；应用管理清单中的应用包名称、应用选择树的节点名称同步按语言显示。',
+            },
+            {
+              tw: '行動端與門戶的報表目錄、門戶應用清單與頂部搜尋的分組名稱同步改為按語系解析，與管理端展示口徑一致。',
+              cn: '移动端与门户的报表目录、门户应用清单与顶部搜索的分组名称同步改为按语言解析，与管理端展示口径一致。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '03 · 門戶設計器預設門戶名稱多語系',
+            cn: '03 · 门户设计器默认门户名称多语言',
+          },
+          tags: ['PORTAL', 'I18N', 'DSJ'],
+          items: [
+            {
+              tw: '門戶設計器新增預設門戶名稱的多語系顯示：預設門戶在資料庫中的名稱字面值為「默认门户」且無 <code>name_i18n</code>，展示時改由語系項 <code>languages.common.defaultPortal</code> 輸出，與前台門戶導覽的處理口徑保持一致。',
+              cn: '门户设计器新增默认门户名称的多语言显示：默认门户在数据库中的名称字面值为“默认门户”且无 <code>name_i18n</code>，展示时改由语言项 <code>languages.common.defaultPortal</code> 输出，与前台门户导航的处理口径保持一致。',
+            },
+            {
+              tw: '繁中語系該語系項由「預設門戶」統一為「預設首頁」；設計器頁頭、屬性面板、門戶分組清單、複製門戶彈窗與刪除確認均按目前語系顯示。',
+              cn: '繁体语言该语言项由“预设门户”统一为“预设首页”；设计器页头、属性面板、门户分组清单、复制门户弹窗与删除确认均按当前语言显示。',
+            },
+            {
+              tw: '編輯保存時若使用者未修改名稱，提交原始名稱而非本地化名稱，避免將多語系文案寫回資料庫造成名稱被污染。',
+              cn: '编辑保存时若用户未修改名称，提交原始名称而非本地化名称，避免将多语言文案写回数据库造成名称被污染。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '04 · 報表版本推進',
+            cn: '04 · 报表版本推进',
+          },
+          tags: ['REPORT', 'DEPENDENCY'],
+          items: [
+            {
+              tw: '報表套件 <code>@h3/report</code> 與 <code>@h3/report-mobile</code> 由 <code>6.3.1-alpha.92</code> 推進至 <code>6.3.1-alpha.96</code>（跨 4 個 alpha 版本）；列印套件維持 <code>2.8.106</code>，行動端基礎組件 <code>h3-mobile-vue</code> 維持 <code>0.2.166</code>。',
+              cn: '报表组件 <code>@h3/report</code> 与 <code>@h3/report-mobile</code> 由 <code>6.3.1-alpha.92</code> 推进至 <code>6.3.1-alpha.96</code>（跨 4 个 alpha 版本）；打印组件维持 <code>2.8.106</code>，移动端基础组件 <code>h3-mobile-vue</code> 维持 <code>0.2.166</code>。',
+            },
+          ],
+        },
+      ],
+      sources: [
+        {
+          source: 'ab006f8ac89..eb8485058df',
+          detail: {
+            tw: '本次 <code>AI-Platform-v1.1.23-dsj.8</code> 為 11/09 版本後的增量提交範圍，共 5 筆可達提交（全部非合併）。',
+            cn: '本次 <code>AI-Platform-v1.1.23-dsj.8</code> 为 11/09 版本后的增量提交范围，共 5 笔可达提交（全部非合并）。',
+          },
+        },
+        {
+          source: '4d66f4d9d64',
+          detail: {
+            tw: '名稱修改未同步修復：管理端、行動端與門戶各處名稱改按目前語系解析，涵蓋應用、分組、表單、視圖與報表。',
+            cn: '名称修改未同步修复：管理端、移动端与门户各处名称改按当前语言解析，涵盖应用、分组、表单、视图与报表。',
+          },
+        },
+        {
+          source: '204c9735b10 / eb8485058df',
+          detail: {
+            tw: '門戶設計器預設門戶名稱多語系（繁中統一為「預設首頁」），並避免本地化名稱寫回資料庫；後續提交統一工具入參為元件實例。',
+            cn: '门户设计器默认门户名称多语言（繁体统一为“预设首页”），并避免本地化名称写回数据库；后续提交统一工具入参为组件实例。',
+          },
+        },
+        {
+          source: '4235836ab90',
+          detail: {
+            tw: '報表套件推進至 <code>6.3.1-alpha.96</code>。',
+            cn: '报表组件推进至 <code>6.3.1-alpha.96</code>。',
+          },
+        },
+        {
+          source: '3e17c292be1',
+          detail: {
+            tw: '根版本與 <code>admin-core</code>、<code>locale</code>、<code>portal-designer</code> 升級至 <code>AI-Platform-v1.1.23-dsj.8</code> 系列。',
+            cn: '根版本与 <code>admin-core</code>、<code>locale</code>、<code>portal-designer</code> 升级至 <code>AI-Platform-v1.1.23-dsj.8</code> 系列。',
+          },
+        },
+      ],
+    },
+    {
       id: 'ai-platform-v1-1-23-dsj-7',
       version: 'AI-Platform-v1.1.23-dsj.7',
       date: { tw: '2026-11-09 發版', cn: '2026-11-09 发布' },
-      badge: { tw: '目前版本', cn: '当前版本' },
+      badge: { tw: '上一版本', cn: '上一版本' },
       meta: {
         tw: '版本升級範圍：e69032b3604 至 HEAD（ab006f8ac89）。對外發版版本為 AI-Platform-v1.1.23-dsj.7，根 package 版本由 dsj.5 直接推進至 dsj.7；承載本次變更的 cloudpivot、admin-core、designer、form、locale、utils 六套件對齊至 1.1.23-ai-platform-dsj.7。共納入 17 筆可達提交（14 筆非合併提交）。',
         cn: '版本升级范围：e69032b3604 至 HEAD（ab006f8ac89）。对外发布版本为 AI-Platform-v1.1.23-dsj.7，根 package 版本由 dsj.5 直接推进至 dsj.7；承载本次变更的 cloudpivot、admin-core、designer、form、locale、utils 六组件对齐至 1.1.23-ai-platform-dsj.7。共纳入 17 笔可达提交（14 笔非合并提交）。',
