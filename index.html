@@ -437,10 +437,205 @@
   };
   var releases = [
     {
+      id: 'ai-platform-v1-1-23-dsj-10',
+      version: 'AI-Platform-v1.1.23-dsj.10',
+      date: { tw: '2026-12-07 發版', cn: '2026-12-07 发布' },
+      badge: { tw: '目前版本', cn: '当前版本' },
+      meta: {
+        tw: '版本升級範圍：266e59df1b9 至 HEAD（13e5fb93bbb）。對外發版版本為 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推進至 dsj.10；cloudpivot、admin-core、form、list、locale、page 六套件分別推進至 dsj.8／9／8／6／9／6。共納入 8 筆可達提交（全部非合併）。<code>extension-dsj</code> 與 <code>cloudpivot-utils</code> 本次有原始碼更新但版本號未隨之推進（分別維持 <code>1.1.22-ai-platform-dsj.2</code> 與 <code>dsj.7</code>）。',
+        cn: '版本升级范围：266e59df1b9 至 HEAD（13e5fb93bbb）。对外发布版本为 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推进至 dsj.10；cloudpivot、admin-core、form、list、locale、page 六组件分别推进至 dsj.8／9／8／6／9／6。共纳入 8 笔可达提交（全部非合并）。<code>extension-dsj</code> 与 <code>cloudpivot-utils</code> 本次有源代码更新但版本号未随之推进（分别维持 <code>1.1.22-ai-platform-dsj.2</code> 与 <code>dsj.7</code>）。',
+      },
+      metrics: [
+        { num: '6', label: { tw: '更新主題', cn: '更新主题' } },
+        { num: '8', label: { tw: '可達提交', cn: '可达提交' } },
+        { num: '8', label: { tw: '非合併提交', cn: '非合并提交' } },
+        { num: '1.1.23', label: { tw: '發版基線', cn: '发布基线' } },
+      ],
+      summary: {
+        tw: '本次 AI-Platform-v1.1.23-dsj.10 為 12/01 版本的增量發版，以多語言治理為主：合併鼎盛佳 20261112 翻譯修正文件（管理端、行動端、門戶三端約 1.8 萬行文案覆蓋）；電子簽章狀態與簽署進度全面多語系化；為 UI 引擎補齊繁體語言包並新增安裝後修復腳本，解決 JS 動作提示顯示簡體或裸 Key 的問題；修復日期控件空值時月份與星期顯示英文、繁體環境誤顯政務微信通知等問題。',
+        cn: '本次 AI-Platform-v1.1.23-dsj.10 为 12/01 版本的增量发布，以多语言治理为主：合并鼎盛佳 20261112 翻译修正文件（管理端、移动端、门户三端约 1.8 万行文案覆盖）；电子签章状态与签署进度全面多语言化；为 UI 引擎补齐繁体语言包并新增安装后修复脚本，解决 JS 动作提示显示简体或裸 Key 的问题；修复日期控件空值时月份与星期显示英文、繁体环境误显政务微信通知等问题。',
+      },
+      sections: [
+        {
+          title: {
+            tw: '01 · 發版基線與套件版本對齊',
+            cn: '01 · 发布基线与组件版本对齐',
+          },
+          tags: ['PACKAGE', 'VERSION', 'DSJ'],
+          items: [
+            {
+              tw: '前端主工程對外發版口徑升級至 <code>AI-Platform-v1.1.23-dsj.10</code>；<code>cloudpivot</code> 升至 <code>dsj.8</code>、<code>cloudpivot-admin-core</code> 升至 <code>dsj.9</code>、<code>cloudpivot-form</code> 升至 <code>dsj.8</code>、<code>cloudpivot-list</code> 升至 <code>dsj.6</code>、<code>cloudpivot-locale</code> 升至 <code>dsj.9</code>、<code>cloudpivot-page</code> 升至 <code>dsj.6</code>，行動端與門戶工程版本同步至 <code>dsj.10</code>。',
+              cn: '前端主工程对外发布口径升级至 <code>AI-Platform-v1.1.23-dsj.10</code>；<code>cloudpivot</code> 升至 <code>dsj.8</code>、<code>cloudpivot-admin-core</code> 升至 <code>dsj.9</code>、<code>cloudpivot-form</code> 升至 <code>dsj.8</code>、<code>cloudpivot-list</code> 升至 <code>dsj.6</code>、<code>cloudpivot-locale</code> 升至 <code>dsj.9</code>、<code>cloudpivot-page</code> 升至 <code>dsj.6</code>，移动端与门户工程版本同步至 <code>dsj.10</code>。',
+            },
+            {
+              tw: '其餘維持原版本線：<code>designer</code>、<code>utils</code> 維持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code> 等維持 <code>dsj.5</code>，<code>portal-designer</code> 維持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 維持 <code>dsj.3</code>，<code>extension-dsj</code> 維持 <code>1.1.22-ai-platform-dsj.2</code>；報表套件維持 <code>6.3.1-alpha.96</code>、列印套件維持 <code>2.8.106</code>。',
+              cn: '其余维持原版本线：<code>designer</code>、<code>utils</code> 维持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code> 等维持 <code>dsj.5</code>，<code>portal-designer</code> 维持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 维持 <code>dsj.3</code>，<code>extension-dsj</code> 维持 <code>1.1.22-ai-platform-dsj.2</code>；报表组件维持 <code>6.3.1-alpha.96</code>、打印组件维持 <code>2.8.106</code>。',
+            },
+            {
+              tw: '<code>extension-dsj</code>（翻譯文件）與 <code>cloudpivot-utils</code>（日期多語言映射）本次均有原始碼變更，但版本號未隨本次發版推進，交付時請確認其入包方式；版本對齊不等同於新增業務功能模組。',
+              cn: '<code>extension-dsj</code>（翻译文件）与 <code>cloudpivot-utils</code>（日期多语言映射）本次均有源代码变更，但版本号未随本次发布推进，交付时请确认其入包方式；版本对齐不等同于新增业务功能模块。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '02 · 鼎盛佳翻譯修正文件合併',
+            cn: '02 · 鼎盛佳翻译修正文件合并',
+          },
+          tags: ['I18N', 'TRANSLATION', 'DSJ'],
+          items: [
+            {
+              tw: '合併鼎盛佳 20261112 原廠翻譯修正版：<code>extension-dsj</code> 為管理端、行動端與門戶分別新增 <code>corrections.zh-TW／zh-CN／en-US</code> 覆蓋文件（繁中約 1 萬行、英文約 4,900 行、簡中約 750 行），僅收錄與目前顯示值不同的條目，由各語系入口以深合併方式覆蓋基礎語系。',
+              cn: '合并鼎盛佳 20261112 原厂翻译修正版：<code>extension-dsj</code> 为管理端、移动端与门户分别新增 <code>corrections.zh-TW／zh-CN／en-US</code> 覆盖文件（繁体约 1 万行、英文约 4,900 行、简体约 750 行），仅收录与当前显示值不同的条目，由各语言入口以深合并方式覆盖基础语系。',
+            },
+            {
+              tw: '設計器、表單控件與介面元件的三語文案同步併入：新增 <code>extension-dsj</code> 的 <code>designer</code>、<code>form-controls</code>、<code>widgets</code> 語系檔；管理端 <code>i18n.js</code> 將 DSJ 元件與設計器文案合併至標準語系，表單控件語系同步合併 DSJ 覆蓋版本。',
+              cn: '设计器、表单控件与界面组件的三语文案同步并入：新增 <code>extension-dsj</code> 的 <code>designer</code>、<code>form-controls</code>、<code>widgets</code> 语系文件；管理端 <code>i18n.js</code> 将 DSJ 组件与设计器文案合并至标准语系，表单控件语系同步合并 DSJ 覆盖版本。',
+            },
+            {
+              tw: '本項為文案覆蓋與語系合併治理，不改變功能邏輯；既有客製化文案以覆蓋文件中的最新譯法為準。',
+              cn: '本项为文案覆盖与语系合并治理，不改变功能逻辑；既有定制化文案以覆盖文件中的最新译法为准。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '03 · 電子簽章狀態與簽署進度多語系',
+            cn: '03 · 电子签章状态与签署进度多语言',
+          },
+          tags: ['I18N', 'ELECTRONIC-SIGN', 'BUGFIX'],
+          items: [
+            {
+              tw: '新增電子簽章狀態本地化工具：將後端回傳的狀態值（<code>draft</code>／<code>waiting</code>／<code>sent</code>／<code>processing</code>／<code>completed</code>／<code>created</code>／<code>done</code>／<code>voided</code>／<code>expired</code>／<code>declined</code> 等）與歷史資料中的中文值（擬定中、等待中、已發送、已完成、已作廢等）統一映射至目前語系；欄位識別相容 <code>vcTitle</code>、<code>name_i18n</code> 等標題欄位。',
+              cn: '新增电子签章状态本地化工具：将后端返回的状态值（<code>draft</code>／<code>waiting</code>／<code>sent</code>／<code>processing</code>／<code>completed</code>／<code>created</code>／<code>done</code>／<code>voided</code>／<code>expired</code>／<code>declined</code> 等）与历史数据中的中文值（拟定中、等待中、已发送、已完成、已作废等）统一映射至当前语言；字段识别兼容 <code>vcTitle</code>、<code>name_i18n</code> 等标题字段。',
+            },
+            {
+              tw: '電子簽章控件的狀態標籤改由語言項輸出，簽署進度相關稱謂由「進程」統一為「進度」，PC 與行動端簽署進程彈窗中的簽署人狀態同步按目前語系顯示；繁中、簡中與英文三語補齊簽署狀態與進度前綴文案。',
+              cn: '电子签章控件的状态标签改由语言项输出，签署进度相关称谓由“进程”统一为“进度”，PC 与移动端签署进程弹窗中的签署人状态同步按当前语言显示；繁体、简体与英文三语补齐签署状态与进度前缀文案。',
+            },
+            {
+              tw: '列表與表單展示同步接入：自訂模板、應用列表、業務函數取值與短文字控件唯讀態均按語系顯示簽署狀態，歷史資料不再出現英文枚舉或簡體殘留。',
+              cn: '列表与表单展示同步接入：自定义模板、应用列表、业务函数取值与短文本控件只读态均按语言显示签署状态，历史数据不再出现英文枚举或简体残留。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '04 · UI 引擎繁體語言包與安裝後修復腳本',
+            cn: '04 · UI 引擎繁体语言包与安装后修复脚本',
+          },
+          tags: ['UI-ENGINE', 'I18N', 'BUILD'],
+          items: [
+            {
+              tw: '修復依賴套件 <code>@cloudpivot-shared/ui-engine-vue</code> 未內建繁體語言包的問題：新增 <code>packages/cloudpivot-page/src/locale/ui-engine.zh-TW.ts</code>（涵蓋 JS 動作、介面元件、事件參數等），並於設計器與執行態的 UI 引擎初始化時合併至 <code>zh_TW</code>／<code>zh-TW</code> 語系，JS 動作的懸停說明與自動補全不再回落簡體或顯示裸 Key。',
+              cn: '修复依赖组件 <code>@cloudpivot-shared/ui-engine-vue</code> 未内置繁体语言包的问题：新增 <code>packages/cloudpivot-page/src/locale/ui-engine.zh-TW.ts</code>（涵盖 JS 动作、界面组件、事件参数等），并在设计器与运行态的 UI 引擎初始化时合并至 <code>zh_TW</code>／<code>zh-TW</code> 语系，JS 动作的悬停说明与自动补全不再回落简体或显示裸 Key。',
+            },
+            {
+              tw: '新增安裝後修復腳本 <code>bin/fix-ui-engine-i18n.js</code> 並掛接至 <code>postinstall</code>：將維護的繁體語言資源複製至依賴包的 <code>languages</code> 目錄，避免動態載入報找不到模組；同時為語言包動態匯入補上 <code>.catch()</code>，缺失時不再產生未處理的 Promise 異常。',
+              cn: '新增安装后修复脚本 <code>bin/fix-ui-engine-i18n.js</code> 并挂接至 <code>postinstall</code>：将维护的繁体语言资源复制至依赖包的 <code>languages</code> 目录，避免动态加载报找不到模块；同时为语言包动态导入补上 <code>.catch()</code>，缺失时不再产生未处理的 Promise 异常。',
+            },
+            {
+              tw: '腳本後續擴展至 <code>@cloudpivot-shared/ui-property-editor</code>：同步複製其繁體語言包並補上匯入異常兜底，屬性編輯器的繁體文案一併生效。',
+              cn: '脚本后续扩展至 <code>@cloudpivot-shared/ui-property-editor</code>：同步复制其繁体语言包并补上导入异常兜底，属性编辑器的繁体文案一并生效。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '05 · 表單與日期控件多語系修復',
+            cn: '05 · 表单与日期控件多语言修复',
+          },
+          tags: ['FORM', 'I18N', 'BUGFIX'],
+          items: [
+            {
+              tw: '修復表單日期控件值為空時，日期選擇器的月份與星期顯示英文的問題：補入 moment 的 <code>zh-tw</code> 語言包，並將語系識別統一為不分大小寫（<code>zh_TW</code>／<code>zh-tw</code> 映射至 <code>zh-tw</code>，<code>en-us</code> 等映射至 <code>en</code>），避免繁體環境回落為英文。',
+              cn: '修复表单日期控件值为空时，日期选择器的月份与星期显示英文的问题：补入 moment 的 <code>zh-tw</code> 语言包，并将语言识别统一为不区分大小写（<code>zh_TW</code>／<code>zh-tw</code> 映射至 <code>zh-tw</code>，<code>en-us</code> 等映射至 <code>en</code>），避免繁体环境回落为英文。',
+            },
+            {
+              tw: '資料標題提示與標題長度佔位符改由語言項輸出（新增 <code>dataTitleDesc</code>、<code>DataTitle</code>、<code>titleLengthPlaceholder</code>），繁中、簡中與英文三語補齊。',
+              cn: '数据标题提示与标题长度占位符改由语言项输出（新增 <code>dataTitleDesc</code>、<code>DataTitle</code>、<code>titleLengthPlaceholder</code>），繁体、简体与英文三语补齐。',
+            },
+            {
+              tw: '繁體環境下不再展示政務微信（<code>GOVWECHAT</code>）通知渠道：流程通知設定與業務規則自訂節點的消息面板同步過濾，其餘語系維持原樣。',
+              cn: '繁体环境下不再展示政务微信（<code>GOVWECHAT</code>）通知渠道：流程通知设置与业务规则自定义节点的消息面板同步过滤，其余语言维持原样。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '06 · 設計器提示與資料項發佈提示修復',
+            cn: '06 · 设计器提示与数据项发布提示修复',
+          },
+          tags: ['DESIGNER', 'BUGFIX', 'ADMIN'],
+          items: [
+            {
+              tw: '設計器 JS 動作的懸停說明與參數描述改為「僅在語言項存在時輸出」，缺少翻譯時回退原有標籤而非顯示 <code>objects.xxx</code> 裸 Key；方法類型提示改按「模型 → 動作 → 標題」路徑取說明。',
+              cn: '设计器 JS 动作的悬停说明与参数描述改为“仅在语言项存在时输出”，缺少翻译时回退原有标签而非显示 <code>objects.xxx</code> 裸 Key；方法类型提示改按“模型 → 动作 → 标题”路径取说明。',
+            },
+            {
+              tw: '資料項發佈失敗（錯誤碼 306101）的提示改為相容後端回傳格式：<code>errmsg</code> 為 JSON 陣列或普通字串皆可解析，解析失敗時回退通用發佈失敗提示，不再因解析異常中斷提示流程。',
+              cn: '数据项发布失败（错误码 306101）的提示改为兼容后端返回格式：<code>errmsg</code> 为 JSON 数组或普通字符串皆可解析，解析失败时回退通用发布失败提示，不再因解析异常中断提示流程。',
+            },
+          ],
+        },
+      ],
+      sources: [
+        {
+          source: '266e59df1b9..13e5fb93bbb',
+          detail: {
+            tw: '本次 <code>AI-Platform-v1.1.23-dsj.10</code> 為 12/01 版本後的增量提交範圍，共 8 筆可達提交（全部非合併）。',
+            cn: '本次 <code>AI-Platform-v1.1.23-dsj.10</code> 为 12/01 版本后的增量提交范围，共 8 笔可达提交（全部非合并）。',
+          },
+        },
+        {
+          source: '99f93f58f26',
+          detail: {
+            tw: '合併鼎盛佳翻譯修正文件：三端覆蓋文案、設計器／表單控件／元件語系與管理端語系合併。',
+            cn: '合并鼎盛佳翻译修正文件：三端覆盖文案、设计器／表单控件／组件语系与管理端语系合并。',
+          },
+        },
+        {
+          source: 'b546b4e9a1d / ffb1456b19a / a498a212ff6',
+          detail: {
+            tw: '電子簽章狀態多語系工具與展示接入、UI 引擎繁體語言包與安裝後修復腳本、表單標題文案與政務微信通知過濾。',
+            cn: '电子签章状态多语言工具与展示接入、UI 引擎繁体语言包与安装后修复脚本、表单标题文案与政务微信通知过滤。',
+          },
+        },
+        {
+          source: '2b2819d75e4',
+          detail: {
+            tw: '日期控件空值時月份／星期顯示英文修復：補入 moment <code>zh-tw</code> 並統一語系識別。',
+            cn: '日期控件空值时月份／星期显示英文修复：补入 moment <code>zh-tw</code> 并统一语言识别。',
+          },
+        },
+        {
+          source: '579f42374ff',
+          detail: {
+            tw: '資料項發佈提示相容 JSON 陣列與字串格式，解析失敗時回退通用提示。',
+            cn: '数据项发布提示兼容 JSON 数组与字符串格式，解析失败时回退通用提示。',
+          },
+        },
+        {
+          source: '674dee39cba',
+          detail: {
+            tw: '安裝後修復腳本擴展至 <code>ui-property-editor</code> 的繁體語言包與匯入兜底。',
+            cn: '安装后修复脚本扩展至 <code>ui-property-editor</code> 的繁体语言包与导入兜底。',
+          },
+        },
+        {
+          source: '13e5fb93bbb',
+          detail: {
+            tw: '根版本與六套件升級至 <code>AI-Platform-v1.1.23-dsj.10</code> 系列。',
+            cn: '根版本与六组件升级至 <code>AI-Platform-v1.1.23-dsj.10</code> 系列。',
+          },
+        },
+      ],
+    },
+    {
       id: 'ai-platform-v1-1-23-dsj-9',
       version: 'AI-Platform-v1.1.23-dsj.9',
       date: { tw: '2026-12-01 發版', cn: '2026-12-01 发布' },
-      badge: { tw: '目前版本', cn: '当前版本' },
+      badge: { tw: '上一版本', cn: '上一版本' },
       meta: {
         tw: '版本升級範圍：eb8485058df 至 HEAD（266e59df1b9）。對外發版版本為 AI-Platform-v1.1.23-dsj.9，根 package 版本由 dsj.8 推進至 dsj.9；<code>cloudpivot-portal-designer</code> 對齊至 1.1.23-ai-platform-dsj.9。共納入 6 筆可達提交（全部非合併），其中 3 筆列表篩選相關提交已於發版前完整撤回，實際功能變更為 1 筆修復與版本升級。',
         cn: '版本升级范围：eb8485058df 至 HEAD（266e59df1b9）。对外发布版本为 AI-Platform-v1.1.23-dsj.9，根 package 版本由 dsj.8 推进至 dsj.9；<code>cloudpivot-portal-designer</code> 对齐至 1.1.23-ai-platform-dsj.9。共纳入 6 笔可达提交（全部非合并），其中 3 笔列表筛选相关提交已于发布前完整撤回，实际功能变更为 1 笔修复与版本升级。',
