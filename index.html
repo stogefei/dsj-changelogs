@@ -442,13 +442,13 @@
       date: { tw: '2026-12-07 發版', cn: '2026-12-07 发布' },
       badge: { tw: '目前版本', cn: '当前版本' },
       meta: {
-        tw: '版本升級範圍：266e59df1b9 至 HEAD（13e5fb93bbb）。對外發版版本為 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推進至 dsj.10；cloudpivot、admin-core、form、list、locale、page 六套件分別推進至 dsj.8／9／8／6／9／6。共納入 8 筆可達提交（全部非合併）。<code>extension-dsj</code> 與 <code>cloudpivot-utils</code> 本次有原始碼更新但版本號未隨之推進（分別維持 <code>1.1.22-ai-platform-dsj.2</code> 與 <code>dsj.7</code>）。',
-        cn: '版本升级范围：266e59df1b9 至 HEAD（13e5fb93bbb）。对外发布版本为 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推进至 dsj.10；cloudpivot、admin-core、form、list、locale、page 六组件分别推进至 dsj.8／9／8／6／9／6。共纳入 8 笔可达提交（全部非合并）。<code>extension-dsj</code> 与 <code>cloudpivot-utils</code> 本次有源代码更新但版本号未随之推进（分别维持 <code>1.1.22-ai-platform-dsj.2</code> 与 <code>dsj.7</code>）。',
+        tw: '版本升級範圍：266e59df1b9 至 HEAD（671804c5f94）。對外發版版本為 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推進至 dsj.10；cloudpivot、admin-core、form、list、locale、page、utils 統一對齊至 1.1.23-ai-platform-dsj.10，<code>extension-dsj</code> 於其 1.1.22 版本線升級至 1.1.22-ai-platform-dsj.10。共納入 10 筆可達提交（全部非合併）。',
+        cn: '版本升级范围：266e59df1b9 至 HEAD（671804c5f94）。对外发布版本为 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推进至 dsj.10；cloudpivot、admin-core、form、list、locale、page、utils 统一对齐至 1.1.23-ai-platform-dsj.10，<code>extension-dsj</code> 于其 1.1.22 版本线升级至 1.1.22-ai-platform-dsj.10。共纳入 10 笔可达提交（全部非合并）。',
       },
       metrics: [
         { num: '6', label: { tw: '更新主題', cn: '更新主题' } },
-        { num: '8', label: { tw: '可達提交', cn: '可达提交' } },
-        { num: '8', label: { tw: '非合併提交', cn: '非合并提交' } },
+        { num: '10', label: { tw: '可達提交', cn: '可达提交' } },
+        { num: '10', label: { tw: '非合併提交', cn: '非合并提交' } },
         { num: '1.1.23', label: { tw: '發版基線', cn: '发布基线' } },
       ],
       summary: {
@@ -464,16 +464,16 @@
           tags: ['PACKAGE', 'VERSION', 'DSJ'],
           items: [
             {
-              tw: '前端主工程對外發版口徑升級至 <code>AI-Platform-v1.1.23-dsj.10</code>；<code>cloudpivot</code> 升至 <code>dsj.8</code>、<code>cloudpivot-admin-core</code> 升至 <code>dsj.9</code>、<code>cloudpivot-form</code> 升至 <code>dsj.8</code>、<code>cloudpivot-list</code> 升至 <code>dsj.6</code>、<code>cloudpivot-locale</code> 升至 <code>dsj.9</code>、<code>cloudpivot-page</code> 升至 <code>dsj.6</code>，行動端與門戶工程版本同步至 <code>dsj.10</code>。',
-              cn: '前端主工程对外发布口径升级至 <code>AI-Platform-v1.1.23-dsj.10</code>；<code>cloudpivot</code> 升至 <code>dsj.8</code>、<code>cloudpivot-admin-core</code> 升至 <code>dsj.9</code>、<code>cloudpivot-form</code> 升至 <code>dsj.8</code>、<code>cloudpivot-list</code> 升至 <code>dsj.6</code>、<code>cloudpivot-locale</code> 升至 <code>dsj.9</code>、<code>cloudpivot-page</code> 升至 <code>dsj.6</code>，移动端与门户工程版本同步至 <code>dsj.10</code>。',
+              tw: '前端主工程對外發版口徑升級至 <code>AI-Platform-v1.1.23-dsj.10</code>；<code>cloudpivot</code>、<code>cloudpivot-admin-core</code>、<code>cloudpivot-form</code>、<code>cloudpivot-list</code>、<code>cloudpivot-locale</code>、<code>cloudpivot-page</code> 與 <code>cloudpivot-utils</code> 統一對齊至 <code>1.1.23-ai-platform-dsj.10</code>，行動端與門戶工程版本同步至 <code>dsj.10</code>。',
+              cn: '前端主工程对外发布口径升级至 <code>AI-Platform-v1.1.23-dsj.10</code>；<code>cloudpivot</code>、<code>cloudpivot-admin-core</code>、<code>cloudpivot-form</code>、<code>cloudpivot-list</code>、<code>cloudpivot-locale</code>、<code>cloudpivot-page</code> 与 <code>cloudpivot-utils</code> 统一对齐至 <code>1.1.23-ai-platform-dsj.10</code>，移动端与门户工程版本同步至 <code>dsj.10</code>。',
             },
             {
-              tw: '其餘維持原版本線：<code>designer</code>、<code>utils</code> 維持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code> 等維持 <code>dsj.5</code>，<code>portal-designer</code> 維持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 維持 <code>dsj.3</code>，<code>extension-dsj</code> 維持 <code>1.1.22-ai-platform-dsj.2</code>；報表套件維持 <code>6.3.1-alpha.96</code>、列印套件維持 <code>2.8.106</code>。',
-              cn: '其余维持原版本线：<code>designer</code>、<code>utils</code> 维持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code> 等维持 <code>dsj.5</code>，<code>portal-designer</code> 维持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 维持 <code>dsj.3</code>，<code>extension-dsj</code> 维持 <code>1.1.22-ai-platform-dsj.2</code>；报表组件维持 <code>6.3.1-alpha.96</code>、打印组件维持 <code>2.8.106</code>。',
+              tw: '<code>extension-dsj</code> 於其 <code>1.1.22</code> 版本線升級至 <code>1.1.22-ai-platform-dsj.10</code>，承載本次三端翻譯修正文件。',
+              cn: '<code>extension-dsj</code> 于其 <code>1.1.22</code> 版本线升级至 <code>1.1.22-ai-platform-dsj.10</code>，承载本次三端翻译修正文件。',
             },
             {
-              tw: '<code>extension-dsj</code>（翻譯文件）與 <code>cloudpivot-utils</code>（日期多語言映射）本次均有原始碼變更，但版本號未隨本次發版推進，交付時請確認其入包方式；版本對齊不等同於新增業務功能模組。',
-              cn: '<code>extension-dsj</code>（翻译文件）与 <code>cloudpivot-utils</code>（日期多语言映射）本次均有源代码变更，但版本号未随本次发布推进，交付时请确认其入包方式；版本对齐不等同于新增业务功能模块。',
+              tw: '其餘維持原版本線：<code>designer</code> 維持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code>、<code>forms</code>、<code>locale-images</code>、<code>mobile-vue</code>、<code>page-designer</code>、<code>platform</code> 等維持 <code>dsj.5</code>，<code>portal-designer</code> 維持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 維持 <code>dsj.3</code>；報表套件維持 <code>6.3.1-alpha.96</code>、列印套件維持 <code>2.8.106</code>；版本對齊不等同於新增業務功能模組。',
+              cn: '其余维持原版本线：<code>designer</code> 维持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code>、<code>forms</code>、<code>locale-images</code>、<code>mobile-vue</code>、<code>page-designer</code>、<code>platform</code> 等维持 <code>dsj.5</code>，<code>portal-designer</code> 维持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 维持 <code>dsj.3</code>；报表组件维持 <code>6.3.1-alpha.96</code>、打印组件维持 <code>2.8.106</code>；版本对齐不等同于新增业务功能模块。',
             },
           ],
         },
@@ -581,10 +581,10 @@
       ],
       sources: [
         {
-          source: '266e59df1b9..13e5fb93bbb',
+          source: '266e59df1b9..671804c5f94',
           detail: {
-            tw: '本次 <code>AI-Platform-v1.1.23-dsj.10</code> 為 12/01 版本後的增量提交範圍，共 8 筆可達提交（全部非合併）。',
-            cn: '本次 <code>AI-Platform-v1.1.23-dsj.10</code> 为 12/01 版本后的增量提交范围，共 8 笔可达提交（全部非合并）。',
+            tw: '本次 <code>AI-Platform-v1.1.23-dsj.10</code> 為 12/01 版本後的增量提交範圍，共 10 筆可達提交（全部非合併）。',
+            cn: '本次 <code>AI-Platform-v1.1.23-dsj.10</code> 为 12/01 版本后的增量提交范围，共 10 笔可达提交（全部非合并）。',
           },
         },
         {
@@ -623,10 +623,10 @@
           },
         },
         {
-          source: '13e5fb93bbb',
+          source: '13e5fb93bbb / 75ee3bf0044 / 671804c5f94',
           detail: {
-            tw: '根版本與六套件升級至 <code>AI-Platform-v1.1.23-dsj.10</code> 系列。',
-            cn: '根版本与六组件升级至 <code>AI-Platform-v1.1.23-dsj.10</code> 系列。',
+            tw: '三次版本同步：根版本與 cloudpivot 系列套件、<code>cloudpivot-utils</code> 及 <code>extension-dsj</code> 全部對齊至 <code>dsj.10</code> 系列（extension-dsj 維持其 1.1.22 版本線）。',
+            cn: '三次版本同步：根版本与 cloudpivot 系列组件、<code>cloudpivot-utils</code> 及 <code>extension-dsj</code> 全部对齐至 <code>dsj.10</code> 系列（extension-dsj 维持其 1.1.22 版本线）。',
           },
         },
       ],
