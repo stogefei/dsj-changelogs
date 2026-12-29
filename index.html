@@ -437,10 +437,158 @@
   };
   var releases = [
     {
+      id: 'ai-platform-v1-1-23-dsj-11',
+      version: 'AI-Platform-v1.1.23-dsj.11',
+      date: { tw: '2026-12-29 發版', cn: '2026-12-29 发布' },
+      badge: { tw: '目前版本', cn: '当前版本' },
+      meta: {
+        tw: '版本升級範圍：671804c5f94 至 HEAD（66c3d373e7d）。對外發版版本為 AI-Platform-v1.1.23-dsj.11，根 package 版本由 dsj.10 推進至 dsj.11；承載本次變更的 <code>cloudpivot-admin-core</code>、<code>cloudpivot-page</code> 對齊至 1.1.23-ai-platform-dsj.11，<code>extension-dsj</code> 於其 1.1.22 版本線升級至 1.1.22-ai-platform-dsj.11。共納入 7 筆可達提交（全部非合併）。',
+        cn: '版本升级范围：671804c5f94 至 HEAD（66c3d373e7d）。对外发布版本为 AI-Platform-v1.1.23-dsj.11，根 package 版本由 dsj.10 推进至 dsj.11；承载本次变更的 <code>cloudpivot-admin-core</code>、<code>cloudpivot-page</code> 对齐至 1.1.23-ai-platform-dsj.11，<code>extension-dsj</code> 于其 1.1.22 版本线升级至 1.1.22-ai-platform-dsj.11。共纳入 7 笔可达提交（全部非合并）。',
+      },
+      metrics: [
+        { num: '5', label: { tw: '更新主題', cn: '更新主题' } },
+        { num: '7', label: { tw: '可達提交', cn: '可达提交' } },
+        { num: '7', label: { tw: '非合併提交', cn: '非合并提交' } },
+        { num: '1.1.23', label: { tw: '發版基線', cn: '发布基线' } },
+      ],
+      summary: {
+        tw: '本次 AI-Platform-v1.1.23-dsj.11 為 12/07 版本的增量發版，聚焦多語言體系收尾：翻譯覆蓋文件改為空值不覆蓋基礎語系的合併方式並補齊大量空白譯文；新增「平台語言資源優先」機制與空串英文兜底，解決屬性編輯器包內英文覆蓋平台文案及空白文案問題；語言設置導出合併 DSJ 元件與設計器文案，保證導出值與畫面值一致；報表套件推進至 6.3.1-alpha.113、列印套件升至 2.8.119。',
+        cn: '本次 AI-Platform-v1.1.23-dsj.11 为 12/07 版本的增量发布，聚焦多语言体系收尾：翻译覆盖文件改为空值不覆盖基础语系的合并方式并补齐大量空白译文；新增“平台语言资源优先”机制与空串英文兜底，解决属性编辑器包内英文覆盖平台文案及空白文案问题；语言设置导出合并 DSJ 组件与设计器文案，保证导出值与画面值一致；报表组件推进至 6.3.1-alpha.113、打印组件升至 2.8.119。',
+      },
+      sections: [
+        {
+          title: {
+            tw: '01 · 發版基線與套件版本對齊',
+            cn: '01 · 发布基线与组件版本对齐',
+          },
+          tags: ['PACKAGE', 'VERSION', 'DSJ'],
+          items: [
+            {
+              tw: '前端主工程對外發版口徑升級至 <code>AI-Platform-v1.1.23-dsj.11</code>；<code>cloudpivot-admin-core</code>、<code>cloudpivot-page</code> 由 <code>dsj.10</code> 升級至 <code>1.1.23-ai-platform-dsj.11</code>，行動端與門戶工程版本同步至 <code>dsj.11</code>。',
+              cn: '前端主工程对外发布口径升级至 <code>AI-Platform-v1.1.23-dsj.11</code>；<code>cloudpivot-admin-core</code>、<code>cloudpivot-page</code> 由 <code>dsj.10</code> 升级至 <code>1.1.23-ai-platform-dsj.11</code>，移动端与门户工程版本同步至 <code>dsj.11</code>。',
+            },
+            {
+              tw: '<code>extension-dsj</code> 於其 <code>1.1.22</code> 版本線升級至 <code>1.1.22-ai-platform-dsj.11</code>，承載本次多語言合併與平台優先機制的擴展包語言檔。',
+              cn: '<code>extension-dsj</code> 于其 <code>1.1.22</code> 版本线升级至 <code>1.1.22-ai-platform-dsj.11</code>，承载本次多语言合并与平台优先机制的扩展包语言文件。',
+            },
+            {
+              tw: '其餘維持原版本線：<code>cloudpivot</code>、<code>form</code>、<code>list</code>、<code>locale</code>、<code>utils</code> 維持 <code>dsj.10</code>，<code>designer</code> 維持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code> 等維持 <code>dsj.5</code>，<code>portal-designer</code> 維持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 維持 <code>dsj.3</code>；版本對齊不等同於新增業務功能模組。',
+              cn: '其余维持原版本线：<code>cloudpivot</code>、<code>form</code>、<code>list</code>、<code>locale</code>、<code>utils</code> 维持 <code>dsj.10</code>，<code>designer</code> 维持 <code>dsj.7</code>，<code>ai</code>、<code>apis</code>、<code>flow</code> 等维持 <code>dsj.5</code>，<code>portal-designer</code> 维持 <code>dsj.9</code>，<code>cloudpivot-kindeditor</code> 维持 <code>dsj.3</code>；版本对齐不等同于新增业务功能模块。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '02 · 報表與列印依賴升級',
+            cn: '02 · 报表与打印依赖升级',
+          },
+          tags: ['REPORT', 'PRINT', 'DEPENDENCY'],
+          items: [
+            {
+              tw: '報表套件 <code>@h3/report</code> 與 <code>@h3/report-mobile</code> 由 <code>6.3.1-alpha.96</code> 經 <code>6.3.1-alpha.110</code> 推進至 <code>6.3.1-alpha.113</code>。',
+              cn: '报表组件 <code>@h3/report</code> 与 <code>@h3/report-mobile</code> 由 <code>6.3.1-alpha.96</code> 经 <code>6.3.1-alpha.110</code> 推进至 <code>6.3.1-alpha.113</code>。',
+            },
+            {
+              tw: '列印套件 <code>@h3print/designer</code>、<code>@h3print/excellit</code>、<code>@h3print/runtime</code> 由 <code>2.8.106</code> 升級至 <code>2.8.119</code>；行動端基礎組件 <code>h3-mobile-vue</code> 維持 <code>0.2.166</code>。',
+              cn: '打印组件 <code>@h3print/designer</code>、<code>@h3print/excellit</code>、<code>@h3print/runtime</code> 由 <code>2.8.106</code> 升级至 <code>2.8.119</code>；移动端基础组件 <code>h3-mobile-vue</code> 维持 <code>0.2.166</code>。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '03 · 翻譯覆蓋空值保護與譯文補齊',
+            cn: '03 · 翻译覆盖空值保护与译文补齐',
+          },
+          tags: ['I18N', 'TRANSLATION', 'DSJ'],
+          items: [
+            {
+              tw: '新增語系合併工具 <code>mergeLocale</code>：將翻譯覆蓋文件中的空字串視為「未提供」，不再覆蓋基礎語系已有的平台文案（先前 lodash 深合併下，修正版翻譯文件中的空單元格會把平台自帶值清空）；管理端、行動端與門戶三端的語系入口改用該工具。',
+              cn: '新增语系合并工具 <code>mergeLocale</code>：将翻译覆盖文件中的空字符串视为“未提供”，不再覆盖基础语系已有的平台文案（先前 lodash 深合并下，修正版翻译文件中的空单元格会把平台自带值清空）；管理端、移动端与门户三端的语言入口改用该工具。',
+            },
+            {
+              tw: '補齊管理端、行動端、門戶繁中與英文覆蓋文件及元件語系中的空白條目（如批次列印、產生 PDF 失敗、列印範本相關提示，以及稽核、流程、AI 等模組的空白項），畫面不再因空值顯示空白鍵值。',
+              cn: '补齐管理端、移动端、门户繁体与英文覆盖文件及组件语系中的空白条目（如批次打印、生成 PDF 失败、打印模板相关提示，以及审计、流程、AI 等模块的空白项），画面不再因空值显示空白键值。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '04 · 平台語言資源優先與空串兜底',
+            cn: '04 · 平台语言资源优先与空串兜底',
+          },
+          tags: ['I18N', 'UI-ENGINE', 'BUGFIX'],
+          items: [
+            {
+              tw: '修復屬性編輯器包內英文覆蓋平台文案的問題：<code>ui-property-editor</code> 每次語系切換會把包內 <code>objects.*</code> 語系塊合併至運行時 i18n（後合併者覆蓋），造成導出值正確但畫面顯示包內英文（Title／Align 等）。現新增平台優先機制，於包內合併後再補一次平台 <code>objects</code> 語系塊：平台非空值優先、平台空值不覆蓋、包內獨有 key 保留；可在 <code>window.config.i18nPlatformFirst === false</code> 或 localStorage 設 <code>i18nPlatformFirst=false</code> 關閉。',
+              cn: '修复属性编辑器包内英文覆盖平台文案的问题：<code>ui-property-editor</code> 每次语言切换会把包内 <code>objects.*</code> 语系块合并至运行时 i18n（后合并者覆盖），造成导出值正确但画面显示包内英文（Title／Align 等）。现新增平台优先机制，于包内合并后再补一次平台 <code>objects</code> 语系块：平台非空值优先、平台空值不覆盖、包内独有 key 保留；可在 <code>window.config.i18nPlatformFirst === false</code> 或 localStorage 设 <code>i18nPlatformFirst=false</code> 关闭。',
+            },
+            {
+              tw: '空串兜底：合併後仍為空串的 <code>objects.*</code> 文案回退英文值（平台英文優先，缺的以元件包英文補齊），不新增 key、不影響非空文案；可在 <code>window.config.i18nEmptyFallback === false</code> 或 localStorage 設 <code>i18nEmptyFallback=false</code> 關閉。機制於 UI 引擎初始化、引擎自身語系合併完成後安裝。',
+              cn: '空串兜底：合并后仍为空串的 <code>objects.*</code> 文案回退英文值（平台英文优先，缺的以组件包英文补齐），不新增 key、不影响非空文案；可在 <code>window.config.i18nEmptyFallback === false</code> 或 localStorage 设 <code>i18nEmptyFallback=false</code> 关闭。机制于 UI 引擎初始化、引擎自身语系合并完成后安装。',
+            },
+            {
+              tw: '補齊 <code>ui-property-editor</code> 三語 <code>tips.input</code>（原包簡中／繁中為空串，且該 key 不在平台語言資源導出中）：三端覆蓋文件新增 <code>objects.tips.input</code>（Please enter／请输入／請輸入），並於安裝後修復腳本寫入依賴包 <code>languages</code> 目錄，確保構建出的 <code>propertyEditor-lang-{en,zh,zh_TW}</code> 文案非空。',
+              cn: '补齐 <code>ui-property-editor</code> 三语 <code>tips.input</code>（原包简中／繁中为空串，且该 key 不在平台语言资源导出中）：三端覆盖文件新增 <code>objects.tips.input</code>（Please enter／请输入／請輸入），并于安装后修复脚本写入依赖包 <code>languages</code> 目录，确保构建出的 <code>propertyEditor-lang-{en,zh,zh_TW}</code> 文案非空。',
+            },
+          ],
+        },
+        {
+          title: {
+            tw: '05 · 語言設置導出與畫面值一致',
+            cn: '05 · 语言设置导出与画面值一致',
+          },
+          tags: ['I18N', 'ADMIN', 'EXPORT'],
+          items: [
+            {
+              tw: '管理端系統集成「語言設置」導出的 <code>widgets</code> 與 <code>designer</code> 文案改以 DSJ 擴展包語言檔為準：先合併平台語言，再以 <code>extension-dsj</code> 的元件與設計器三語文案覆蓋，修正導出值與畫面顯示不一致的問題。',
+              cn: '管理端系统集成“语言设置”导出的 <code>widgets</code> 与 <code>designer</code> 文案改以 DSJ 扩展包语言文件为准：先合并平台语言，再以 <code>extension-dsj</code> 的组件与设计器三语文案覆盖，修正导出值与画面显示不一致的问题。',
+            },
+          ],
+        },
+      ],
+      sources: [
+        {
+          source: '671804c5f94..66c3d373e7d',
+          detail: {
+            tw: '本次 <code>AI-Platform-v1.1.23-dsj.11</code> 為 12/07 版本後的增量提交範圍，共 7 筆可達提交（全部非合併）。',
+            cn: '本次 <code>AI-Platform-v1.1.23-dsj.11</code> 为 12/07 版本后的增量提交范围，共 7 笔可达提交（全部非合并）。',
+          },
+        },
+        {
+          source: '5743eb20964 / d4b3a1c77ca',
+          detail: {
+            tw: '依賴升級：報表套件經 <code>6.3.1-alpha.110</code> 推至 <code>6.3.1-alpha.113</code>，列印套件升至 <code>2.8.119</code>。',
+            cn: '依赖升级：报表组件经 <code>6.3.1-alpha.110</code> 推至 <code>6.3.1-alpha.113</code>，打印组件升至 <code>2.8.119</code>。',
+          },
+        },
+        {
+          source: 'd90683b8d7e',
+          detail: {
+            tw: '翻譯覆蓋空值保護與譯文補齊、平台語言資源優先機制、語言設置導出合併 DSJ 元件與設計器文案。',
+            cn: '翻译覆盖空值保护与译文补齐、平台语言资源优先机制、语言设置导出合并 DSJ 组件与设计器文案。',
+          },
+        },
+        {
+          source: 'a2d3cd73633 / c24e9fbc7c5 / a1f1bec30ab',
+          detail: {
+            tw: '<code>tips.input</code> 補充與撤回（淨變更為零），後於 <code>a1f1bec30ab</code> 重新補齊三語文案、空串兜底與安裝後修復腳本寫入。',
+            cn: '<code>tips.input</code> 补充与撤回（净变更为零），后于 <code>a1f1bec30ab</code> 重新补齐三语文案、空串兜底与安装后修复脚本写入。',
+          },
+        },
+        {
+          source: '66c3d373e7d',
+          detail: {
+            tw: '根版本與 <code>admin-core</code>、<code>page</code>、<code>extension-dsj</code> 升級至 <code>AI-Platform-v1.1.23-dsj.11</code> 系列。',
+            cn: '根版本与 <code>admin-core</code>、<code>page</code>、<code>extension-dsj</code> 升级至 <code>AI-Platform-v1.1.23-dsj.11</code> 系列。',
+          },
+        },
+      ],
+    },
+    {
       id: 'ai-platform-v1-1-23-dsj-10',
       version: 'AI-Platform-v1.1.23-dsj.10',
       date: { tw: '2026-12-07 發版', cn: '2026-12-07 发布' },
-      badge: { tw: '目前版本', cn: '当前版本' },
+      badge: { tw: '上一版本', cn: '上一版本' },
       meta: {
         tw: '版本升級範圍：266e59df1b9 至 HEAD（671804c5f94）。對外發版版本為 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推進至 dsj.10；cloudpivot、admin-core、form、list、locale、page、utils 統一對齊至 1.1.23-ai-platform-dsj.10，<code>extension-dsj</code> 於其 1.1.22 版本線升級至 1.1.22-ai-platform-dsj.10。共納入 10 筆可達提交（全部非合併）。',
         cn: '版本升级范围：266e59df1b9 至 HEAD（671804c5f94）。对外发布版本为 AI-Platform-v1.1.23-dsj.10，根 package 版本由 dsj.9 推进至 dsj.10；cloudpivot、admin-core、form、list、locale、page、utils 统一对齐至 1.1.23-ai-platform-dsj.10，<code>extension-dsj</code> 于其 1.1.22 版本线升级至 1.1.22-ai-platform-dsj.10。共纳入 10 笔可达提交（全部非合并）。',
